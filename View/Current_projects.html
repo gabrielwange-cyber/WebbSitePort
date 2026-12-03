@@ -15,26 +15,35 @@
 
     <body>
         <main>
-            <header class = "MainHeader" >
-                <nav class="Main_nav">
-                    <ul>
-                        <li>
-                            <a class="Home_nav" href="/View/Home.html" aria-current="page">Home</a>
+            <header class="site-header">
+                <nav class="navigation">
+                    <ul class="navigation__list">
+                        <li class="navigation__item">
+                            <a class="navigation__link" href="/View/Home.html">Hem</a>
                         </li>
-                        <li>
-                            <a class="Project_page_old" href="/View/Utbildning.html" aria-current="page">Utbildning</a>
+        
+                        <li class="navigation__item">
+                            <a class="navigation__link" href="/View/Utbildning.html">Utbildning</a>
                         </li>
-                        <li>
-                            <a class="Current_Project" href="/View/Current_projects.html" aria-current="page">Nuvarande Projekt</a>
+        
+                        <li class="navigation__item">
+                            <a class="navigation__link" href="/View/Current_projects.html">Nuvarande Projekt</a>
                         </li>
-                        <li>
-                            <a class="Skills" href="/View/Kompetenser.html" aria-current="page">Kompetenser</a>
+        
+                        <li class="navigation__item">
+                            <a class="navigation__link" href="/View/Kompetenser.html">Kompetenser</a>
                         </li>
-                        <li>
-                            <a class="About_page" href="/View/About-Me.html" aria-current="page">Mer om Mig</a>
+        
+                        <li class="navigation__item">
+                            <a class="navigation__link" href="/View/About-Me.html">Mer om Mig</a>
                         </li>
-                        <li>
-                            <a class="About_page" href="/View/Kontakta.html" aria-current="page">Kontakta mig</a>
+        
+                        <li class="navigation__item">
+                            <a class="navigation__link navigation__link--active"
+                               href="/View/Kontakta.html"
+                               aria-current="page">
+                               Kontakta mig
+                            </a>
                         </li>
                     </ul>
                 </nav>
@@ -78,11 +87,28 @@
 </p>
 </article>
 </main>
-<footer>
-    <ul>
-        <li><a href="tel=+46710122222">Ring mig</a></li>
-        <li><a href="mailto:ArondomExample@gmail.com">Maila Mig</a></li>
-        <li><a href="https://www.linkedin.com" target="_blank">Linkdin</a></li>
+<footer class="site-footer">
+    <ul class="site-footer__list">
+        <li class="site-footer__item">
+            <a class="site-footer__link" href="tel:+46710122222">
+                Ring mig
+            </a>
+        </li>
+
+        <li class="site-footer__item">
+            <a class="site-footer__link" href="mailto:ArondomExample@gmail.com">
+                Maila mig
+            </a>
+        </li>
+
+        <li class="site-footer__item">
+            <a class="site-footer__link"
+               href="https://www.linkedin.com"
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn
+            </a>
+        </li>
     </ul>
 </footer>
 </body>

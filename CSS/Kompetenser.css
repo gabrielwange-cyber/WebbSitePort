@@ -1,16 +1,32 @@
-table{
+
+/* Skills table */
+.skills-table {
     width: 100%;
     margin-top: 20px;
+    border-collapse: collapse;
 }
-th, td{
+
+/* Table headings and cells */
+.skills-table__heading,
+.skills-table__cell {
     border: 1px solid black;
     padding: 12px;
     text-align: left;
 }
-th{
+
+/* Table headings */
+.skills-table__heading {
     background-color: black;
     color: white;
 }
-td{
+
+/* Table cells */
+.skills-table__cell {
     background-color: white;
+}
+
+/* Table caption */
+.skills-table__caption {
+    margin-bottom: 10px;
+    font-weight: bold;
 }

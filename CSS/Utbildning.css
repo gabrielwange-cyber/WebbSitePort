@@ -1,0 +1,36 @@
+
+.education-section {
+    width: 100%;
+    margin: 30px auto;
+}
+
+.education-section__title {
+    text-align: center;
+}
+
+.education-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.education-table__caption {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.education-table__heading,
+.education-table__cell {
+    border: 1px solid black;
+    padding: 12px;
+    text-align: left;
+}
+
+.education-table__heading {
+    background-color: black;
+    color: white;
+}
+
+.education-table__cell {
+    background-color: white;
+}

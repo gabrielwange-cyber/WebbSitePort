@@ -1,80 +1,156 @@
+
 <!DOCTYPE html>
 <html lang="sv">
-    <head>
-        <link rel="shortcut icon" href="#">
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width-device-width, inital-scale-1.0">
-        <meta name="description" content="Tidigare utbildning för Erik">
-        <meta name="keywords" content="It-Specialist, IT-Säkerhet, Högskolan Dalarna, Mjukvaru-Utvecklare">
-        <meta name="author" content="Erik Eriksson">
-        <title> Utbidlning </title>
-        <link rel="stylesheet" href="/CSS/Site.css">
-        <link rel="stylesheet" href="/CSS/Kompetenser.css">
-        <script src="/JavaScript/script.js" defer></script>
-    </head>
-   
-    <body>
-        <main>
-    <header class = "MainHeader" >
-        <nav class="Main_nav">
-            <h1>Mina utbildingar</h1>
-            <ul>
-                <li>
-                    <a class="Home_nav" href="/View/Home.html" aria-current="page">Hem</a>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tidigare utbildning för Erik">
+    <meta name="keywords" content="IT-Specialist, IT-Säkerhet, Högskolan Dalarna, Mjukvaru-Utvecklare">
+    <meta name="author" content="Erik Eriksson">
+
+    <title>Utbildning</title>
+
+    <link rel="shortcut icon" href="#">
+    <link rel="stylesheet" href="../CSS/Site.css">
+    <link rel="stylesheet" href="../CSS/Utbildning.css">
+
+    <script src="../JavaScript/script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navigation">
+            <ul class="navigation__list">
+
+                <li class="navigation__item">
+                    <a class="navigation__link" href="Home.html">Hem</a>
                 </li>
-                <li>
-                    <a class="Project_page_old" href="/View/Utbildning.html" aria-current="page">Utbildning</a>
+
+                <li class="navigation__item">
+                    <a class="navigation__link navigation__link--active"
+                       href="Utbildning.html"
+                       aria-current="page">
+                        Utbildning
+                    </a>
                 </li>
-                <li>
-                    <a class="Current_Project" href="/View/Current_projects.html" aria-current="page">Nuvarande Projekt</a>
+
+                <li class="navigation__item">
+                    <a class="navigation__link" href="Current_projects.html">
+                        Nuvarande Projekt
+                    </a>
                 </li>
-                <li>
-                    <a class="Skills" href="/View/Kompetenser.html" aria-current="page">Kompetenser</a>
+
+                <li class="navigation__item">
+                    <a class="navigation__link" href="Kompetenser.html">
+                        Kompetenser
+                    </a>
                 </li>
-                <li>
-                    <a class="About_page" href="/View/About-Me.html" aria-current="page">Mer om Mig</a>
+
+                <li class="navigation__item">
+                    <a class="navigation__link" href="About-Me.html">
+                        Mer om Mig
+                    </a>
                 </li>
-                <li>
-                    <a class="About_page" href="/View/Kontakta.html" aria-current="page">Kontakta mig</a>
+
+                <li class="navigation__item">
+                    <a class="navigation__link" href="Kontakta.html">
+                        Kontakta mig
+                    </a>
                 </li>
+
             </ul>
         </nav>
     </header>
-        <table class="Utbildning">
-            <caption hidden>Mina utblidningar</caption>
-            <tr>
-                <th>Utbildning</th>
-                <th></th>
-            </tr>
-            <tr>
-                <td>Animation och Visualisering</td>
-                <td>
-                      2020-2023
-                </td>
-            </tr>
-        
-            <tr>
-                <td>IT-Säkerhet och mjukvarutestning </td>
-                <td>
-                    2023-2024
-                </td>
-            </tr>
-            <tr>
-                <td>
-                Blizzard-Entertainment - Quality Assurance, Application Security lead, Red Team specialist
-                </td>
-                <td>
-                    2024-
-                </td>
-            </tr>
-        </table>
+
+    <main>
+        <section class="education-section">
+
+            <h1 class="education-section__title">Mina utbildningar</h1>
+
+            <table class="education-table">
+
+                <caption class="education-table__caption">
+                    Mina utbildningar och erfarenheter
+                </caption>
+
+                <thead>
+                    <tr>
+                        <th class="education-table__heading">
+                            Utbildning
+                        </th>
+
+                        <th class="education-table__heading">
+                            Tidsperiod
+                        </th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td class="education-table__cell">
+                            Animation och Visualisering
+                        </td>
+
+                        <td class="education-table__cell">
+                            2020–2023
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="education-table__cell">
+                            IT-Säkerhet och mjukvarutestning
+                        </td>
+
+                        <td class="education-table__cell">
+                            2023–2024
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="education-table__cell">
+                            Blizzard-Entertainment - Quality Assurance,
+                            Application Security Lead, Red Team Specialist
+                        </td>
+
+                        <td class="education-table__cell">
+                            2024–
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
     </main>
-    <footer>
-        <ul>
-            <li><a href="tel=+46710122222">Ring mig</a></li>
-            <li><a href="mailto:ArondomExample@gmail.com">Maila Mig</a></li>
-            <li><a href="https://www.linkedin.com" target="_blank">Linkdin</a></li>
+
+    <footer class="site-footer">
+        <ul class="site-footer__list">
+
+            <li class="site-footer__item">
+                <a class="site-footer__link" href="tel:+46710122222">
+                    Ring mig
+                </a>
+            </li>
+
+            <li class="site-footer__item">
+                <a class="site-footer__link" href="mailto:ArondomExample@gmail.com">
+                    Maila mig
+                </a>
+            </li>
+
+            <li class="site-footer__item">
+                <a class="site-footer__link"
+                   href="https://www.linkedin.com"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </li>
+
         </ul>
     </footer>
+
 </body>
 </html>
