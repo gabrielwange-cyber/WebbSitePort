@@ -5,7 +5,7 @@
     <head>
         <link rel="shortcut icon" href="#">
         <meta charset="UTF-8">
-        <meta name="viewport" content="width-device-width, inital-scale-1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="Erik Eriksson,  specialist snälla anställ mig jag har ingenstans att bo">
         <meta name="keywords" content="It-Specialist, IT-Säkerhet, Högskolan Dalarna, Mjukvaru-Utvecklare">
         <meta name="author" content="Erik Eriksson">
@@ -16,12 +16,12 @@
     </head>
 
     <body>
-        <main>
+        
             <header class="site-header">
                 <nav class="navigation">
                     <ul class="navigation__list">
                         <li class="navigation__item">
-                            <a class="navigation__link" href="/View/Home.html">Hem</a>
+                            <a class="navigation__link navigation__link--active" href="/View/Home.html" aria-current="page">Hem</a>
                         </li>
         
                         <li class="navigation__item">
@@ -41,23 +41,21 @@
                         </li>
         
                         <li class="navigation__item">
-                            <a class="navigation__link navigation__link--active"
-                               href="/View/Kontakta.html"
-                               aria-current="page">
+                            <a class="navigation__link"
+                               href="/View/Kontakta.html">
                                Kontakta mig
                             </a>
                         </li>
                     </ul>
                 </nav>
             </header>
-        <article>
-            <h1 class="Mainstyle">Hello Gamers</h1>
-                <p>Vad rolig att du kikar förbi, Vill du veta mer om mig kan du kika på uppåt där finns lite länkar till mer information om mig</p>
-            <picture>
-            <img src="/Shared/Images/headshot-960.jpg" alt="Headshot of Erik" style="float:right" fetchpriority=high 
+            <main>
+        <article class="home-article">
+            <h1 class="home-article__title">Hello Gamers</h1>
+                <p class="home-article__text">Vad rolig att du kikar förbi, Vill du veta mer om mig kan du kika på uppåt där finns lite länkar till mer information om mig</p>
+            <img class="home-article__image" src="/Shared/Images/headshot-960.jpg" alt="Headshot of Erik" style="float:right" fetchpriority=high width="800" height="800"
             srcset="/Shared/Images/headshot-480.jpg 480w, /Shared/Images/headshot-960.jpg 960w, /Shared/Images/headshot-1280.jpg 1280w"
-            sizes="(max-width: 480px) 100vw,(max-width: 960px) 70vw,240px">     
-        </picture>
+            sizes="(max-width: 480px) 100vw,(max-width: 960px) 70vw,240px">    
         </article>
         </main>
         <footer class="site-footer">
