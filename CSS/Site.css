@@ -1,71 +1,149 @@
-
-/* Header */
-.site-header {
-    width: 100%;
-    padding: 15px 0;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+/** alla bodies å mains **/
+*, *::before, *::after {
+    box-sizing: border-box;
 }
 
-/* Navigation */
-.navigation {
-    max-width: 1200px;
-    margin: 0 auto;
+html {
+    scroll-behavior: smooth;
+    min-height: 100%;
 }
 
-.navigation__list {
+body {
+    font-family: Verdana, Tahoma, sans-serif;
+    background: linear-gradient(to top, #ececec, #ffffff);
+    line-height: 1.5;
+    margin: 0;                
     display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 35px;
+    flex-direction: column;
+}
 
+main {
+    width: min(100% - 30px, 1000px);
+    margin: 0 auto;
+    padding: 16px 0 40px;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+a {
+    color: #1b3829;
+}
+
+/*ref list add more hyper link classes in here*/
+.about-section__ref,
+.home-article__link,
+.project__link
+{
+    color: brown;
+}
+
+.site-header {
+    background: #000000;
+    padding: 18px 16px;
+}
+
+.navigation__list,
+.site-footer__list {
     list-style: none;
     margin: 0;
     padding: 0;
+    display: flex;
 }
 
-.navigation__link {
-    display: inline-block;
-    text-decoration: none;
-    font-family: Arial, sans-serif;
-    font-size: 16px;
-    font-weight: 600;
-
-    padding: 10px 5px;
-
-    transition: color 0.3s ease,
-                transform 0.3s ease;
+.navigation__list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
 }
 
-.navigation__link:hover {
-    transform: translateY(-2px);
-}
-
-.navigation__link--active {
-    color: black;
-}
-
-/* Footer */
+.navigation__link,
 .site-footer__link {
     display: inline-block;
-    padding: 12px 16px;
-    min-height: 24px;
-    line-height: 24px;
-    margin: 4px 0;
+    color: #ffffff;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
-.site-footer__item {
-    margin-bottom: 8px;
+.navigation__link:hover,
+.navigation__link:focus-visible,
+.navigation__link--active,
+.site-footer__link:hover,
+.site-footer__link:focus-visible {
+    border-bottom-color: #d9c98f;
 }
 
-/* Responsive navigation */
-@media (max-width: 650px) {
-    .navigation__list {
-        flex-wrap: wrap;
-        gap: 5px 10px;
-        padding: 0 10px;
-    }
 
-    .navigation__link {
-        font-size: 14px;
-    }
+.site-footer {
+    margin-top: auto;        
+    min-height: 220px;
+    padding: 40px 16px;
+    background: #000000;
+    color: #ffffff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    gap: 20px 60px;
+    text-align: center;
+}
+
+.site-footer h2 {
+    flex-basis: 100%;
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.site-footer h3 {
+    margin: 0 0 10px;
+    font-size: 1rem;
+    color: #d9c98f;
+}
+
+.site-footer address {
+    font-style: normal;
+}
+
+.site-footer__list {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.site-footer__link:hover,
+.site-footer__link:focus-visible {
+    transform: scale(1.05);
+}
+
+/* Respektera den som stängt av animationer i sitt system */
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none; animation: none; }
+    html { scroll-behavior: auto; }
+}
+
+/* Claudes plan här under, ville ha något som är way out of my league, dvs när man hovrar footer/header så gör det de gör */
+/* Matrix scramble effect (used by scramble.js) */
+.scramble {
+    --scramble-noise: #0d9c19;  /* "Matrix green" for the random glyphs */
+    --scramble-hit: #ffffff;    /* short flash when a letter locks in */
+    white-space: nowrap;
+    text-decoration: inherit;
+}
+
+.scramble__cell {
+    display: inline-block;      /* lets every letter keep its own fixed-width slot */
+    text-align: center;
+    text-decoration: inherit;   /* inline-blocks don't get the link's underline otherwise */
+}
+
+.scramble__cell--noise {
+    color: var(--scramble-noise);
+    text-shadow: 0 0 6px var(--scramble-noise);
+}
+
+.scramble__cell--hit {
+    color: var(--scramble-hit);
+    text-shadow: 0 0 4px var(--scramble-hit), 0 0 12px var(--scramble-noise);
 }

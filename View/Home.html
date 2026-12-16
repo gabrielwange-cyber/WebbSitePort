@@ -1,88 +1,113 @@
 <!DOCTYPE html>
-<html lang="sv">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Christofer Johansson and Gabriel Wange,  IT-Säkerhet och mjukvarutestning student at DU">
+    <meta name="keywords" content="IT-Specialist, IT-Säkerhet, Högskolan Dalarna, Mjukvaru-Utvecklare, Student, Dalarna University, software developer, Software tester ">
+    <meta name="author" content="Christofer Johansson and Gabriel Wange">
 
-   
-    <head>
-        <link rel="shortcut icon" href="#">
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width-device-width, inital-scale-1.0">
-        <meta name="description" content="Erik Eriksson,  specialist snälla anställ mig jag har ingenstans att bo">
-        <meta name="keywords" content="It-Specialist, IT-Säkerhet, Högskolan Dalarna, Mjukvaru-Utvecklare">
-        <meta name="author" content="Erik Eriksson">
-        <title> Front Page </title>
-        <link rel="stylesheet" href="/CSS/Site.css">
-        <link rel="stylesheet" href="/CSS/Home.css">
-        <script src="/JavaScript/script.js" defer></script>
-    </head>
+    <title> Front Page </title>
+    <link rel="shortcut icon" href="#">
+    <link rel="stylesheet" href="../CSS/Site.css">
+    <link rel="stylesheet" href="../CSS/Home.css">
+    <link rel="stylesheet" href="../CSS/Refernces_settings.css">
+    <script src="../JavaScript/script.js" defer></script>
+</head>
 
-    <body>
-        <main>
-            <header class="site-header">
-                <nav class="navigation">
-                    <ul class="navigation__list">
-                        <li class="navigation__item">
-                            <a class="navigation__link" href="/View/Home.html">Hem</a>
-                        </li>
+<body>
+<header class="site-header">
+    <nav class="navigation">
+        <ul class="navigation__list">
+            <li class="navigation__item">
+                <a class="navigation__link navigation__link--active" href="Home.html" aria-current="page">Home</a>
+            </li>
+            <li class="navigation__item">
+                <a class="navigation__link" href="Education.html">Education</a>
+            </li>
+            <li class="navigation__item">
+                <a class="navigation__link" href="Projects.html">Projects</a>
+            </li>
+            <li class="navigation__item">
+                <a class="navigation__link" href="Skills.html">Skills</a>
+            </li>
+            <li class="navigation__item">
+                <a class="navigation__link" href="AboutMe.html">About Me</a>
+            </li>
+            <li class="navigation__item">
+                <a class="navigation__link" href="Contact.html">Contact Me</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <article class="home-article">
+
+
+            <img class="home-article__image home-article__image--gym" src="../Shared/Images/gym-960.jpg" alt="Selfie" fetchpriority="high"
+            srcset="../Shared/Images/gym-480.jpg 480w, ../Shared/Images/gym-960.jpg 960w, ../Shared/Images/gym-1280.jpg 1280w"
+            sizes="(max-width: 480px) 100vw,(max-width: 960px) 70vw,240px"> 
+          
+
+        <h1 class="home-article__title">Welcome to our homepage</h1>
         
-                        <li class="navigation__item">
-                            <a class="navigation__link" href="/View/Utbildning.html">Utbildning</a>
-                        </li>
-        
-                        <li class="navigation__item">
-                            <a class="navigation__link" href="/View/Current_projects.html">Nuvarande Projekt</a>
-                        </li>
-        
-                        <li class="navigation__item">
-                            <a class="navigation__link" href="/View/Kompetenser.html">Kompetenser</a>
-                        </li>
-        
-                        <li class="navigation__item">
-                            <a class="navigation__link" href="/View/About-Me.html">Mer om Mig</a>
-                        </li>
-        
-                        <li class="navigation__item">
-                            <a class="navigation__link navigation__link--active"
-                               href="/View/Kontakta.html"
-                               aria-current="page">
-                               Kontakta mig
-                            </a>
-                        </li>
-                    </ul>
-                </nav>
-            </header>
-        <article>
-            <h1 class="Mainstyle">Hello Gamers</h1>
-                <p>Vad rolig att du kikar förbi, Vill du veta mer om mig kan du kika på uppåt där finns lite länkar till mer information om mig</p>
-            <picture>
-            <img src="/Shared/Images/headshot-960.jpg" alt="Headshot of Erik" style="float:right" fetchpriority=high 
-            srcset="/Shared/Images/headshot-480.jpg 480w, /Shared/Images/headshot-960.jpg 960w, /Shared/Images/headshot-1280.jpg 1280w"
-            sizes="(max-width: 480px) 100vw,(max-width: 960px) 70vw,240px">     
-        </picture>
-        </article>
-        </main>
-        <footer class="site-footer">
+        <h2>
+            Christofer Johansson
+        </h2>
+        <p class="home-article__text">Excited to have you here, My name is Christofer Johansson and I'm a student at Dalarna University where I'm studying IT-Säkerhet och mjukvarustesting.
+            Use the top of the page to navigate around my website, but i suggest you start at my <a class="home-article__link" href="Projects.html">projects</a>.
+            If You need help with something, consider Me. <span class="home-article__text-extra"> Just look at the picture how helpful I can be. </span> 
+        </p>
+
+
+
+            <img class="home-article__image home-article__image--helping"
+                 src="../Shared/Images/helping-960.jpg"
+                 srcset="../Shared/Images/helping-480.jpg 480w,
+                         ../Shared/Images/helping-960.jpg 960w,
+                         ../Shared/Images/helping-1280.jpg 1280w"
+                 sizes="(max-width: 480px) 100vw, (max-width: 960px) 70vw, 240px"
+                 alt="Me holding the bottom of a ladder while an adult stands on it working on the house"
+                 loading="lazy">
+            
+            <svg class="home-article__arrow" viewBox="0 0 120 80" aria-hidden="true">
+                <path d="M110 12 C 95 55, 55 70, 16 56"/>
+                <path d="M30 44 L16 56 L32 67"/>
+            </svg>
+
+    </article>
+    <article>
+        <h2>
+            Gabriel Wange
+        </h2>
+        <p class="home-article__text">
+            Hello! my name is Gabriel Wange, I'm glad you are here. A little about me like Christofer I too studied at Högskolan Dalarna in Borlänge I love camping fishing and computers. if you would like to know more I would recommend getting to know us on the page <a class="home-article__link" href="AboutMe.html">About_Me</a>    
+        </p>
+    </article>
+</main>
+
+<footer class="site-footer">
+    <h2>Kontaktinformation</h2>
+    <section class="contact">
+        <h3>Christofer Johansson:</h3>
+        <address>
             <ul class="site-footer__list">
-                <li class="site-footer__item">
-                    <a class="site-footer__link" href="tel:+46710122222">
-                        Ring mig
-                    </a>
-                </li>
-    
-                <li class="site-footer__item">
-                    <a class="site-footer__link" href="mailto:ArondomExample@gmail.com">
-                        Maila mig
-                    </a>
-                </li>
-    
-                <li class="site-footer__item">
-                    <a class="site-footer__link"
-                       href="https://www.linkedin.com"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        LinkedIn
-                    </a>
-                </li>
+                <li><a class="site-footer__link" href="tel:+7745986632">Call Christofer</a></li>
+                <li><a class="site-footer__link" href="mailto:Plackers@gmail.com">Mail Christofer</a></li>
             </ul>
-        </footer>
+        </address>
+    </section>
+
+    <section class="contact">
+        <h3>Gabriel Wange:</h3>
+        <address>
+            <ul class="site-footer__list">
+                <li><a class="site-footer__link" href="tel:+0021321231">Call Gabriel</a></li>
+                <li><a class="site-footer__link" href="mailto:Plackers@gmail.com">Mail Gabriel</a></li>
+            </ul>
+        </address>
+    </section>
+</footer>
 </body>
 </html>

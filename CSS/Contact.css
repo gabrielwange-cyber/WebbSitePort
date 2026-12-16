@@ -1,0 +1,20 @@
+.contact-form{
+    max-width: 200px;
+    margin: 0;
+    padding: 12px;
+}
+
+.contact-form__input{
+    border: 1.5px solid #1b3829;
+    font: inherit;
+}
+
+.contact-form__fieldset{
+    border: 1.5px solid #1b3829;
+}
+
+.contact-form__button{
+    display: block;
+    margin-left: auto;
+}
+

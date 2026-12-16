@@ -1,12 +1,10 @@
 
-/* Skills table */
 .skills-table {
     width: 100%;
     margin-top: 20px;
     border-collapse: collapse;
 }
 
-/* Table headings and cells */
 .skills-table__heading,
 .skills-table__cell {
     border: 1px solid black;
@@ -14,18 +12,15 @@
     text-align: left;
 }
 
-/* Table headings */
 .skills-table__heading {
     background-color: black;
     color: white;
 }
 
-/* Table cells */
 .skills-table__cell {
     background-color: white;
 }
 
-/* Table caption */
 .skills-table__caption {
     margin-bottom: 10px;
     font-weight: bold;

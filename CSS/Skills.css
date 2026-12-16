@@ -1,0 +1,93 @@
+.skills-section__title {
+    text-align: center;
+}
+
+.skills-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fffaf0;
+    border: 1px solid #c9d3c9;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.skills-table__heading,
+.skills-table__cell {
+    padding: 12px 16px;
+    vertical-align: top;
+}
+
+.skills-table__heading {
+    background: #1b3829;
+    color: #f7f4ea;
+    text-align: left;
+}
+
+.skills-table tbody tr:nth-child(even) {
+    background: #eef1e8;
+}
+
+.skills-table tbody tr + tr .skills-table__cell {
+    border-top: 1px solid #c9d3c9;
+}
+
+.skills-table__cell:first-child {
+    font-weight: bold;
+    color: #1b3829;
+    border-left: 5px solid #d9c98f;
+}
+
+/* telefon */
+@media (max-width: 767px) {
+    .skills-table,
+    .skills-table tbody,
+    .skills-table tr,
+    .skills-table__cell {
+        display: block;
+    }
+
+    .skills-table {
+        background: none;
+        border: none;
+        border-radius: 0;
+    }
+
+    .skills-table thead {
+        display: none;
+    }
+
+    .skills-table tbody tr {
+        margin-bottom: 14px;
+        background: #fffaf0;
+        border: 1px solid #c9d3c9;
+        border-left: 5px solid #d9c98f;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .skills-table tbody tr .skills-table__cell {
+        border: none;
+        padding: 6px 14px;
+        font-weight: normal;
+    }
+
+    .skills-table tbody tr .skills-table__cell:first-child {
+        background: #1b3829;
+        color: #f7f4ea;
+        font-size: 1.1rem;
+        font-weight: bold;
+        padding: 10px 14px;
+    }
+
+    .skills-table__cell:nth-child(2)::before {
+        content: "Description: ";
+        font-weight: bold;
+    }
+
+    .skills-table__cell:nth-child(3)::before {
+        content: "How: ";
+        font-weight: bold;
+    }
+}

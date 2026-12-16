@@ -1,0 +1,100 @@
+h1 {
+    text-align: center;
+}
+
+.course-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fffaf0;
+    border: 1px solid #c9d3c9;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.course-table__caption {
+    text-align: left;
+    font-style: italic;
+    font-weight: bold;
+    font-size: larger;
+    color: #1b3829;
+    margin-bottom: 10px;
+}
+
+.course-table__heading,
+.course-table__cell {
+    padding: 12px 16px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.course-table thead .course-table__heading {
+    background: #1b3829;
+    color: #f7f4ea;
+}
+
+.course-table tbody tr:nth-child(even) {
+    background: #eef1e8;
+}
+
+.course-table tbody tr + tr > * {
+    border-top: 1px solid #c9d3c9;
+}
+
+.course-table__cell:first-child {
+    font-weight: bold;
+    color: #1b3829;
+    border-left: 5px solid #d9c98f;
+}
+
+/* telefon */
+@media (max-width: 767px) {
+    .course-table,
+    .course-table caption,
+    .course-table tbody,
+    .course-table tr,
+    .course-table__cell {
+        display: block;
+    }
+
+    .course-table {
+        background: none;
+        border: none;
+        border-radius: 0;
+    }
+
+    .course-table thead {
+        display: none;
+    }
+
+    .course-table tbody tr {
+        margin-bottom: 14px;
+        background: #fffaf0;
+        border: 1px solid #c9d3c9;
+        border-left: 5px solid #d9c98f;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .course-table tbody tr > * {
+        border: none;
+    }
+
+    .course-table tbody tr .course-table__cell {
+        border: none;
+        padding: 6px 14px;
+    }
+
+    .course-table tbody tr .course-table__cell:first-child {
+        background: #1b3829;
+        color: #f7f4ea;
+        font-size: 1.1rem;
+        padding: 10px 14px;
+    }
+
+    .course-table__cell:nth-child(2)::before { content: "Course code: "; font-weight: bold; }
+    .course-table__cell:nth-child(3)::before { content: "Credits: "; font-weight: bold; }
+    .course-table__cell:nth-child(4)::before { content: "Rating: "; font-weight: bold; }
+    .course-table__cell:nth-child(5)::before { content: "Comment: "; font-weight: bold; }
+}
