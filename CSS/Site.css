@@ -13,6 +13,7 @@ body {
     background: linear-gradient(to top, #ececec, #ffffff);
     line-height: 1.5;
     margin: 0;                
+    min-height: 100dvh; /*Do not remove this line no matter what unless you want some sites to break */
     display: flex;
     flex-direction: column;
 }
